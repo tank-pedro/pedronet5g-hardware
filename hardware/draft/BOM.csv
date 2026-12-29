@@ -1,0 +1,15 @@
+DOCUMENT STATUS: DRAFT — NOT FOR FABRICATION,Ref,Qty,Candidate / description,Status / key TBDs,Note
+DRAFT — NOT FOR FABRICATION,J1,1,Solar input connector,TBD,"Connector rating, polarity, enclosure"
+DRAFT — NOT FOR FABRICATION,F1,1,Input fuse,TBD,Current/voltage/interrupt rating
+DRAFT — NOT FOR FABRICATION,D1,1,TVS / reverse protection,TBD,"Panel Voc, surge, topology"
+DRAFT — NOT FOR FABRICATION,U1,1,TI BQ24650 charger controller,Candidate,External power components and charge profile TBD
+DRAFT — NOT FOR FABRICATION,Q1/Q2,2,Charger MOSFETs,TBD,Voltage/current/thermal selection
+DRAFT — NOT FOR FABRICATION,L1,1,Charger inductor,TBD,Saturation and ripple sizing
+DRAFT — NOT FOR FABRICATION,J2,1,External battery connector,TBD,"Pack chemistry, voltage, current, BMS TBD"
+DRAFT — NOT FOR FABRICATION,U2,1,Buck converter to modem rail,TBD,"3.7 V nominal, remain 3.135–4.4 V; peak capacity TBD"
+DRAFT — NOT FOR FABRICATION,U3,1,Host rail converter,TBD,CM4 power requirements and rail TBD
+DRAFT — NOT FOR FABRICATION,U4,1,Compute host / CM4 carrier,Candidate,Exact CM4/carrier variant TBD
+DRAFT — NOT FOR FABRICATION,J3,1,M.2 Key-B modem socket,Candidate,RM520N-GL pinout and mechanical variant verify
+DRAFT — NOT FOR FABRICATION,J4,1,SIM socket,TBD,SIM voltage / pin map / ESD TBD
+DRAFT — NOT FOR FABRICATION,J5-J7,3,RF antenna connections,Placeholder,MAIN/DIV/GNSS; connector + RF design TBD
+DRAFT — NOT FOR FABRICATION,BMS,1,Battery management/protection,External placeholder,Pack must be protected; charge compatibility TBD
