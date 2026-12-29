@@ -1,0 +1,15 @@
+Ref,Qty,Candidate / description,Status / key TBDs,Note
+J1,1,Solar input connector,TBD,"Connector rating, polarity, enclosure"
+F1,1,Input fuse,TBD,Current/voltage/interrupt rating
+D1,1,TVS / reverse protection,TBD,"Panel Voc, surge, topology"
+U1,1,TI BQ24650 charger controller,Candidate,External power components and charge profile TBD
+Q1/Q2,2,Charger MOSFETs,TBD,Voltage/current/thermal selection
+L1,1,Charger inductor,TBD,Saturation and ripple sizing
+J2,1,External battery connector,TBD,"Pack chemistry, voltage, current, BMS TBD"
+U2,1,Buck converter to modem rail,TBD,"3.7 V nominal, remain 3.135–4.4 V; peak capacity TBD"
+U3,1,Host rail converter,TBD,CM4 power requirements and rail TBD
+U4,1,Compute host / CM4 carrier,Candidate,Exact CM4/carrier variant TBD
+J3,1,M.2 Key-B modem socket,Candidate,RM520N-GL pinout and mechanical variant verify
+J4,1,SIM socket,TBD,SIM voltage / pin map / ESD TBD
+J5-J7,3,RF antenna connections,Placeholder,MAIN/DIV/GNSS; connector + RF design TBD
+BMS,1,Battery management/protection,External placeholder,Pack must be protected; charge compatibility TBD

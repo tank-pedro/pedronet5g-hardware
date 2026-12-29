@@ -1,0 +1,16 @@
+DRAFT — NOT FOR FABRICATION
+PedroNet5G Solar — conceptual connection map, rev 0.1
+
+No pin-level netlist exists. This file records intended functional relationships only; do not interpret as wired nets.
+
+1. External solar panel J1 → input protection block (fuse/TVS/reverse protection TBD) → BQ24650 candidate power input. Verify cold Voc, transients, and controller voltage envelope.
+2. BQ24650 charging stage → J2 battery connector / external protected battery+BMS. Battery chemistry, pack voltage, charge profile and BMS coordination TBD.
+3. Battery supply → U2 converter → modem supply rail; RM520N-GL candidate requires 3.135–4.4 V, nominal 3.7 V per referenced engineering docs. Peak current and transient design TBD.
+4. Battery supply → U3 converter → CM4/host rail TBD. Host-side modem USB/PCIe interface TBD.
+5. Host ↔ M.2 Key-B modem candidate (RM520N-GL): exact pin map, USB/PCIe wiring, power pins, control pins and keying to verify from current vendor documents.
+6. SIM socket ↔ modem SIM interface: voltage, pin assignments and ESD protection TBD.
+7. RF MAIN/DIV/GNSS ↔ modem and antenna connectors: connector type, matching, keepouts, controlled impedance and antenna selection TBD.
+
+Planning assumptions from docs/engineering-draft.md: 25 W average / 45 W peak; >=300 Wh battery placeholder. Not frozen ratings. BQ24650 and CM4 are candidates, not released selections.
+
+No ERC, DRC, simulation, bench test, safety review or homologation performed/claimed. All pinouts and component ratings remain subject to professional design review.

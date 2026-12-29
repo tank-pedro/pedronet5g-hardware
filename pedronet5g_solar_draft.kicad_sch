@@ -1,0 +1,145 @@
+(kicad_sch (version 20211014) (generator kiutils)
+  (paper "A4")
+
+  (title_block
+    (title "PedroNet5G Solar | DRAFT — NOT FOR FABRICATION")
+    (date "2026-12-28")
+    (rev "0.1-draft")
+    (company "PedroNet5G — preliminary concept")
+  )
+  (lib_symbols)
+
+  (rectangle (start 20 25) (end 95 70)
+    (stroke (width 0.5) (type default))
+    (fill (type none))
+  )
+  (rectangle (start 110 25) (end 185 70)
+    (stroke (width 0.5) (type default))
+    (fill (type none))
+  )
+  (rectangle (start 200 25) (end 270 70)
+    (stroke (width 0.5) (type default))
+    (fill (type none))
+  )
+  (rectangle (start 20 90) (end 95 135)
+    (stroke (width 0.5) (type default))
+    (fill (type none))
+  )
+  (rectangle (start 110 90) (end 185 135)
+    (stroke (width 0.5) (type default))
+    (fill (type none))
+  )
+  (rectangle (start 200 90) (end 270 135)
+    (stroke (width 0.5) (type default))
+    (fill (type none))
+  )
+  (rectangle (start 20 155) (end 95 193)
+    (stroke (width 0.5) (type default))
+    (fill (type none))
+  )
+  (rectangle (start 110 155) (end 185 193)
+    (stroke (width 0.5) (type default))
+    (fill (type none))
+  )
+  (rectangle (start 200 155) (end 270 193)
+    (stroke (width 0.5) (type default))
+    (fill (type none))
+  )
+
+  (text_box "PV INPUT + PROTECTION
+J1 external solar panel
+Fuse / TVS / reverse protection: TBD
+Voc/cold, surge, current rating: TBD"
+    (at 22 27) (size 71 41)
+    (stroke (width 0.0))
+    (fill (type none))
+    (effects (font (size 1.0 1.0)))
+  )
+  (text_box "SOLAR CHARGER CANDIDATE
+U1: TI BQ24650
+VCC operating range 5–28 V; verify PV envelope
+MOSFETs / L / sense / NTC: TBD"
+    (at 112 27) (size 71 41)
+    (stroke (width 0.0))
+    (fill (type none))
+    (effects (font (size 1.0 1.0)))
+  )
+  (text_box "BATTERY CONNECTOR + BMS
+J2 external protected pack
+Chemistry / voltage / capacity: TBD
+BMS + charge profile compatibility: TBD"
+    (at 202 27) (size 66 41)
+    (stroke (width 0.0))
+    (fill (type none))
+    (effects (font (size 1.0 1.0)))
+  )
+  (text_box "MODEM POWER CONVERSION
+U2 buck: pack → 3.7 V nominal rail
+RM520N-GL: 3.135–4.4 V input
+Peak current, topology, feedback TBD"
+    (at 22 92) (size 71 41)
+    (stroke (width 0.0))
+    (fill (type none))
+    (effects (font (size 1.0 1.0)))
+  )
+  (text_box "HOST POWER CONVERSION
+U3 buck: pack → host rail TBD
+CM4 host candidate
+Input/output ratings and power TBD"
+    (at 112 92) (size 71 41)
+    (stroke (width 0.0))
+    (fill (type none))
+    (effects (font (size 1.0 1.0)))
+  )
+  (text_box "COMPUTE + 5G
+CM4 candidate; exact carrier TBD
+J3 M.2 Key-B: RM520N-GL candidate
+Pin map / USB / PCIe / power TBD"
+    (at 202 92) (size 66 41)
+    (stroke (width 0.0))
+    (fill (type none))
+    (effects (font (size 1.0 1.0)))
+  )
+  (text_box "SIM INTERFACE
+SIM socket / voltage / ESD TBD
+Modem SIM pin mapping unverified"
+    (at 22 157) (size 71 34)
+    (stroke (width 0.0))
+    (fill (type none))
+    (effects (font (size 1.0 1.0)))
+  )
+  (text_box "RF / ANTENNAS
+MAIN / DIV / GNSS placeholders
+MHF4/IPEX type and RF layout TBD
+No antenna connection asserted"
+    (at 112 157) (size 71 34)
+    (stroke (width 0.0))
+    (fill (type none))
+    (effects (font (size 1.0 1.0)))
+  )
+  (text_box "SYSTEM NOTES
+25 W avg / 45 W peak assumptions
+≥300 Wh pack placeholder
+Not frozen ratings; validate thermals"
+    (at 202 157) (size 66 34)
+    (stroke (width 0.0))
+    (fill (type none))
+    (effects (font (size 1.0 1.0)))
+  )
+
+  (text "DRAFT — NOT FOR FABRICATION" (at 20 12)
+    (effects (font (size 1.0 1.0)))
+  )
+  (text "CONCEPTUAL ENERGY FLOW: PV → protected input → BQ24650 candidate → external protected battery → separate modem and host converters. Functional relationship only; no electrical nets/pins defined."
+    (at 20 210)
+    (effects (font (size 1.0 1.0)))
+  )
+  (text "No verified pin-level wiring, component values, footprints, layout, current/thermal design, RF design, ERC or DRC. Datasheet revisions and exact variants must be checked."
+    (at 20 225)
+    (effects (font (size 1.0 1.0)))
+  )
+
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)
