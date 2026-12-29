@@ -1,12 +1,43 @@
-# PedroNet5G Solar hardware — DRAFT — NOT FOR FABRICATION
+# PedroNet5G Solar Hardware
 
-Preliminary block-level KiCad artifact set. It deliberately makes no pin-level connections: symbols, verified pinouts, component ratings, footprints, routing and power integrity have not been designed.
+**Status: early concept study — not a build-ready design.**
 
-- `pedronet5g_solar_draft.kicad_sch`: functional block diagram and TBD notes (not an electrical schematic).
-- `pedronet5g_solar_outline_draft.kicad_pcb`: placeholder 100 × 70 mm board outline and placement-zone notes only; no footprints/copper. Dimensions are illustrative, not validated.
-- `BOM.csv`: candidate/placeholder list, not procurement BOM.
-- `NETLIST_CONNECTION_MAP.txt`: functional relationships, expressly not a pin-level netlist.
+This repository documents an early study for a solar-powered remote gateway using a host computer and a 5G modem. It is an operator-network client concept, not a 5G base station. Component names are candidates unless explicitly identified as verified facts in the engineering study.
 
-Design facts/assumptions follow existing README and `docs/engineering-draft.md`: BQ24650 and CM4 candidates; RM520N-GL input 3.135–4.4 V, nominal 3.7 V; 25 W average / 45 W peak planning assumptions; >=300 Wh pack placeholder. Ratings are not frozen.
+> **Safety notice:** Do not fabricate, assemble, charge, or energize hardware from these files. The KiCad files are incomplete study artifacts; they do not contain a validated electrical schematic or PCB layout. No simulation, ERC/DRC, physical test, battery safety review, or Anatel approval has been completed.
 
-**Not fabricated, energized, simulated, tested, ERC/DRC checked, safety reviewed, or homologated.** Verify latest datasheets, connector/pinout variants, battery/BMS compatibility, high-current transient/thermal design, solar cold Voc/surge, RF layout, Anatel requirements, enclosure and mechanical fit before detailed design.
+This GitHub repository is public. Do not add credentials, private network or customer data, or supplier material that is not authorized for publication.
+
+## Project status
+
+| Area | Current status |
+|---|---|
+| System concept | Solar-powered remote gateway; deployment and operating requirements are not defined |
+| Host and modem | Raspberry Pi CM4 and Quectel RM520N-GL are candidates; exact variants and interfaces are not frozen |
+| Power and battery | Architecture is conceptual; no power-path, regulator, battery pack, or protection design is approved |
+| Schematics and PCB | Draft/block-level artifacts only; not electrically complete and not for fabrication |
+| Verification | No simulation, ERC/DRC, bench test, safety review, or regulatory approval performed |
+
+The most important next step is to define the deployment conditions, measure the real load profile, and set the required autonomy. Until then, panel, charger, battery, and regulator sizing remain illustrative only. See the [system requirements worksheet](docs/system-requirements.md) and [engineering study](docs/engineering-draft.md).
+
+## Repository contents
+
+| Path | Purpose and limitations |
+|---|---|
+| `docs/system-requirements.md` | Requirements to collect before sizing or selecting components |
+| `docs/engineering-draft.md` | Concept, candidate components, assumptions, and validation gates |
+| `hardware/pedronet5g_solar_charger.kicad_sch` | Unvalidated charger draft; known wiring concerns are documented in `hardware/ALERTA_CARREGADOR.md` |
+| `hardware/pedronet5g_arquitetura.kicad_sch` | Functional architecture study, not a pin-level schematic |
+| `hardware/pedronet5g_solar_charger.kicad_pcb` | Illustrative board outline only; no placed components or routing |
+| `BOM.csv` | Candidate/placeholder list, not a procurement BOM |
+| `NETLIST_CONNECTION_MAP.txt` | Functional relationships, not an electrical netlist |
+
+## Engineering workflow
+
+1. Complete the requirements worksheet with measured or source-backed evidence.
+2. Verify exact component variants, current manufacturer documents, and battery-pack data.
+3. Review and freeze the power architecture before creating a pin-level schematic.
+4. Complete peer review, ERC/DRC, layout and thermal analysis before any controlled bench validation.
+5. Determine the applicable Brazilian Anatel requirements before making product or compliance claims.
+
+Every gate is still open. Keep assumptions visibly labeled, record document revisions and test evidence, and update the status before presenting any artifact as complete.

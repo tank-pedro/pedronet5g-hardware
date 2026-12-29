@@ -1,6 +1,6 @@
 # PedroNet5G Solar — preliminary engineering study
 
-**Rev 0.2 | Internal proposal only — NOT fabrication-ready.** Repo stays private. No KiCad circuit/PCB, simulation, ERC/DRC, physical tests, battery safety validation, or Anatel approval performed. Do not build, charge, or power hardware from this study.
+**Rev 0.2 | Preliminary study — NOT fabrication-ready.** This repository is public. No complete pin-level schematic or routed PCB, simulation, ERC/DRC, physical tests, battery safety validation, or Anatel approval has been completed. Do not build, charge, or power hardware from this study. See the [system requirements worksheet](system-requirements.md) before making component or sizing decisions.
 
 ## Concept and draft architecture
 Solar-powered remote gateway/router: panel input protection + charger + protected external battery + dedicated regulators + host SoM + socketed M.2 5G, all power-management and modem interfaces on one carrier PCB. Use a vendor-assembled pack with documented integrated BMS; no bare cells on main PCB. This is an operator-network client terminal, not a 5G base station; needs coverage, compatible SIM/data plan and provisioning.
